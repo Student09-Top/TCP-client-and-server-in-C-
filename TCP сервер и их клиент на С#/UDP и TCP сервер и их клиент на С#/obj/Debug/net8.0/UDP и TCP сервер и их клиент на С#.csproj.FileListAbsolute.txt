@@ -1,0 +1,28 @@
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.exe
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.deps.json
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.runtimeconfig.json
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.dll
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.pdb
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.AssemblyInfoInputs.cache
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.AssemblyInfo.cs
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.csproj.CoreCompileInputs.cache
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.dll
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\refint\UDP и TCP сервер и их клиент на С#.dll
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.pdb
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.genruntimeconfig.cache
+C:\Users\admin1\source\repos\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\ref\UDP и TCP сервер и их клиент на С#.dll
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.exe
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.deps.json
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.runtimeconfig.json
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.dll
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\bin\Debug\net8.0\UDP и TCP сервер и их клиент на С#.pdb
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.AssemblyInfoInputs.cache
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.AssemblyInfo.cs
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.csproj.CoreCompileInputs.cache
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.dll
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\refint\UDP и TCP сервер и их клиент на С#.dll
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.pdb
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\UDP и TCP сервер и их клиент на С#.genruntimeconfig.cache
+C:\Users\admin1\Desktop\Мои проекты по сетевому програмированию\UDP и TCP сервер и их клиент на С#\UDP и TCP сервер и их клиент на С#\obj\Debug\net8.0\ref\UDP и TCP сервер и их клиент на С#.dll
